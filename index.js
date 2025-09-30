@@ -18,12 +18,12 @@ const cardBar=(car)=>{
         
          <div class="bg-white rounded-2xl ">
               <img class="w-full h-[250px] rounded-t-2xl p-1" src="${element.image}" alt="">
-              <div class="p-4 space-y-2">
+              <div class="p-4 space-y-1">
               <h1 class="px-3 text-2xl font-semibold">${element.name}</h1>
               <p class="px-3 line-clamp-5">${element.description}</p>
-              <div class="flex justify-between p-3">
+              <div class="flex justify-between items-center p-3">
                 <button class="border-1 border-green-400 text-xl rounded-xl p-2">${element.category}</button>
-                <h2>$ ${element.price}</h2>
+                <h2 class="text-2xl">$ ${element.price}</h2>
               </div>
               <button class="rounded-full py-2 w-full bg-green-600 text-xl text-white">Add to cart</button>
               </div>
@@ -38,15 +38,7 @@ const cardBar=(car)=>{
 allPlantTree()
 
 
-// "plants": [
-// {
-// "id": 1,
-// "image": "https://i.ibb.co.com/cSQdg7tf/mango-min.jpg",
-// "name": "Mango Tree",
-// "description": "A fast-growing tropical tree that produces delicious, juicy mangoes during summer. Its dense green canopy offers shade, while its sweet fruits are rich in vitamins and minerals.",
-// "category": "Fruit Tree",
-// "price": 500
-// },
+
 
 
 const categoresLod=()=>{
