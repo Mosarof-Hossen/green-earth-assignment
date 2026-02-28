@@ -59,7 +59,7 @@ const categoreseLesson = (lessons) => {
 
   const allDiv = document.createElement("div");
   allDiv.innerHTML = `
-    <h1 class="text-base py-2 px-2 rounded-sm hover:bg-green-600 hover:text-white" onclick="allPlantTree()">all Name</h1>
+    <h1 class="text-base py-2 px-2 rounded-sm hover:bg-green-600 hover:text-white" onclick="allPlantTree()">All Tree</h1>
     
     `;
   categorAp.appendChild(allDiv);
